@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 
-const WEBHOOK_URL = "https://tabindaf66.app.n8n.cloud/webhook/dataextract-ai";
+const WEBHOOK_URL = "https://projects-pro.app.n8n.cloud/webhook/dataextract-ai";
 
 export type ExtractionPayload = {
   url: string;
